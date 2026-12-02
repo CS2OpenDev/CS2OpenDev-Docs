@@ -4,7 +4,7 @@ title: Modules
 
 # Binary Modules
 
-> Source: **Build 26879581** · 2026-11-23 · `windows-x86_64` · schema `0.13.0`
+> Source: **Build 27045800** · 2026-11-30 · `windows-x86_64` · schema `0.13.0`
 
 140 binaries read for this build, each with its SHA-256, size, export / schema-registration counts, and the engine interface versions it resolved at load.
 
