@@ -8,7 +8,7 @@ kind: class
 
 # C_WeaponCZ75a
 
-> Source: **Build 27045800** · 2026-11-30 · `windows-x86_64` · schema `0.13.0`
+> Source: **Build 27215354** · 2026-12-07 · `windows-x86_64` · schema `0.13.0`
 
 **Kind:** class · **Size:** 8096 bytes (`0x1fa0`) · **Align:** 16 · **Module:** client
 

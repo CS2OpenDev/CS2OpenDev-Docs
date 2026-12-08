@@ -8,7 +8,7 @@ kind: class
 
 # C_OP_MaintainSequentialPath
 
-> Source: **Build 27045800** · 2026-11-30 · `windows-x86_64` · schema `0.13.0`
+> Source: **Build 27215354** · 2026-12-07 · `windows-x86_64` · schema `0.13.0`
 
 **Kind:** class · **Size:** 1680 bytes (`0x690`) · **Align:** 16 · **Module:** particles
 

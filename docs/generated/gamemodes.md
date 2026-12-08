@@ -4,7 +4,7 @@ title: Game Modes
 
 # Game Modes & Map Groups
 
-> Source: **Build 27045800** · 2026-11-30 · `windows-x86_64` · schema `0.13.0`
+> Source: **Build 27215354** · 2026-12-07 · `windows-x86_64` · schema `0.13.0`
 
 Game types and their nested game modes (from `gamemodes.txt`): max players, map groups, and per-mode convar overrides.
 

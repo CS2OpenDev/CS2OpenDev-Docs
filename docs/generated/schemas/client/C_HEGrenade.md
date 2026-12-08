@@ -8,7 +8,7 @@ kind: class
 
 # C_HEGrenade
 
-> Source: **Build 27045800** · 2026-11-30 · `windows-x86_64` · schema `0.13.0`
+> Source: **Build 27215354** · 2026-12-07 · `windows-x86_64` · schema `0.13.0`
 
 **Kind:** class · **Size:** 8224 bytes (`0x2020`) · **Align:** 16 · **Module:** client
 

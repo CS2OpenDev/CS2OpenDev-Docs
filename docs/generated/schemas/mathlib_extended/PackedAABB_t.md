@@ -8,7 +8,7 @@ kind: class
 
 # PackedAABB_t
 
-> Source: **Build 27045800** · 2026-11-30 · `windows-x86_64` · schema `0.13.0`
+> Source: **Build 27215354** · 2026-12-07 · `windows-x86_64` · schema `0.13.0`
 
 **Kind:** class · **Size:** 8 bytes (`0x8`) · **Align:** n/a (unspecified) · **Module:** mathlib_extended
 

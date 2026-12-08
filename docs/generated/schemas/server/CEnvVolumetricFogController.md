@@ -8,7 +8,7 @@ kind: class
 
 # CEnvVolumetricFogController
 
-> Source: **Build 27045800** · 2026-11-30 · `windows-x86_64` · schema `0.13.0`
+> Source: **Build 27215354** · 2026-12-07 · `windows-x86_64` · schema `0.13.0`
 
 **Kind:** class · **Size:** 1368 bytes (`0x558`) · **Align:** 8 · **Module:** server
 

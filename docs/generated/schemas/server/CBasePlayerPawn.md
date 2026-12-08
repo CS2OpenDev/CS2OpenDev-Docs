@@ -8,7 +8,7 @@ kind: class
 
 # CBasePlayerPawn
 
-> Source: **Build 27045800** · 2026-11-30 · `windows-x86_64` · schema `0.13.0`
+> Source: **Build 27215354** · 2026-12-07 · `windows-x86_64` · schema `0.13.0`
 
 Base class for the in-world player pawn — the physical body a controller drives.  Aggregates the player service components (movement, weapons, observer, camera, …).
 

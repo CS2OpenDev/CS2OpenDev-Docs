@@ -8,7 +8,7 @@ kind: class
 
 # PulseRuntimeConstantIndex_t
 
-> Source: **Build 27045800** · 2026-11-30 · `windows-x86_64` · schema `0.13.0`
+> Source: **Build 27215354** · 2026-12-07 · `windows-x86_64` · schema `0.13.0`
 
 **Kind:** class · **Size:** 2 bytes (`0x2`) · **Align:** n/a (unspecified) · **Module:** pulse_runtime_lib
 

@@ -8,7 +8,7 @@ kind: class
 
 # CFuncRotator
 
-> Source: **Build 27045800** · 2026-11-30 · `windows-x86_64` · schema `0.13.0`
+> Source: **Build 27215354** · 2026-12-07 · `windows-x86_64` · schema `0.13.0`
 
 **Kind:** class · **Size:** 2480 bytes (`0x9b0`) · **Align:** 16 · **Module:** server
 
