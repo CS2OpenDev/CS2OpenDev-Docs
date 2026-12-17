@@ -8,7 +8,7 @@ kind: class
 
 # CCSWeaponBase
 
-> Source: **Build 27215354** · 2026-12-07 · `windows-x86_64` · schema `0.13.0`
+> Source: **Build 27459479** · 2026-12-17 · `windows-x86_64` · schema `0.13.0`
 
 Extends CBasePlayerWeapon with CS2-specific mechanics: recoil accumulation, accuracy penalty, silencer state, burst-fire mode, and weapon inspect.
 

@@ -8,7 +8,7 @@ kind: class
 
 # CCSPlayer_BulletServices
 
-> Source: **Build 27215354** · 2026-12-07 · `windows-x86_64` · schema `0.13.0`
+> Source: **Build 27459479** · 2026-12-17 · `windows-x86_64` · schema `0.13.0`
 
 Component tracking bullet-hit statistics registered on the server side.
 

@@ -8,7 +8,7 @@ kind: enum
 
 # loadout_slot_t
 
-> Source: **Build 27215354** · 2026-12-07 · `windows-x86_64` · schema `0.13.0`
+> Source: **Build 27459479** · 2026-12-17 · `windows-x86_64` · schema `0.13.0`
 
 Full per-loadout equipment-slot enumeration (weapons, grenades, and cosmetic/agent slots).  Used to index CCSPlayerController_InventoryServices loadout data.
 

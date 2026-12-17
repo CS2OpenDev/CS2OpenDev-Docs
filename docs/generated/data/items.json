@@ -21915,7 +21915,25 @@
       "item_type_name": "#CSGO_Type_WeaponCase",
       "name": "crate_sticker_pack_singapore2026_all",
       "name_token": "#CSGO_crate_sticker_pack_singapore2026_all",
-      "prefab_id": "singapore2026_sticker_capsule_prefab_volatile volatile_pricing_stickercap_2050",
+      "prefab_id": "singapore2026_sticker_capsule_prefab_volatile singapore2026_sticker_pricing_data",
+      "resolution": {
+        "classname": "prefab:weapon_case_base",
+        "descriptionToken": "own",
+        "itemSlot": "unresolved",
+        "itemTypeName": "prefab:weapon_case_base",
+        "nameToken": "own"
+      }
+    },
+    {
+      "classname": "supply_crate",
+      "def_index": 5425,
+      "description_token": "#CSGO_crate_sticker_pack_singapore2026_all_desc",
+      "is_default": false,
+      "item_slot": "",
+      "item_type_name": "#CSGO_Type_WeaponCase",
+      "name": "crate_sticker_pack_singapore2026_champion",
+      "name_token": "#CSGO_crate_sticker_pack_singapore2026_all",
+      "prefab_id": "singapore2026_sticker_capsule_prefab_volatile singapore2026_sticker_pricing_data",
       "resolution": {
         "classname": "prefab:weapon_case_base",
         "descriptionToken": "own",
@@ -33896,6 +33914,114 @@
     },
     {
       "classname": "collectible_item",
+      "def_index": 5182,
+      "description_token": "#CSGO_Collectible_Desc_GlobalGeneral2027",
+      "is_default": false,
+      "item_slot": "",
+      "item_type_name": "#CSGO_Type_Collectible",
+      "name": "prestige coin 2027",
+      "name_token": "#CSGO_Collectible_GlobalGeneral2027",
+      "prefab_id": "prestige_coin",
+      "resolution": {
+        "classname": "prefab:collectible",
+        "descriptionToken": "own",
+        "itemSlot": "unresolved",
+        "itemTypeName": "prefab:collectible",
+        "nameToken": "own"
+      }
+    },
+    {
+      "classname": "collectible_item",
+      "def_index": 5183,
+      "description_token": "#CSGO_Collectible_Desc_GlobalGeneral2027",
+      "is_default": false,
+      "item_slot": "",
+      "item_type_name": "#CSGO_Type_Collectible",
+      "name": "prestige coin 2027 level 2",
+      "name_token": "#CSGO_Collectible_GlobalGeneral2027",
+      "prefab_id": "prestige_coin",
+      "resolution": {
+        "classname": "prefab:collectible",
+        "descriptionToken": "own",
+        "itemSlot": "unresolved",
+        "itemTypeName": "prefab:collectible",
+        "nameToken": "own"
+      }
+    },
+    {
+      "classname": "collectible_item",
+      "def_index": 5184,
+      "description_token": "#CSGO_Collectible_Desc_GlobalGeneral2027",
+      "is_default": false,
+      "item_slot": "",
+      "item_type_name": "#CSGO_Type_Collectible",
+      "name": "prestige coin 2027 level 3",
+      "name_token": "#CSGO_Collectible_GlobalGeneral2027",
+      "prefab_id": "prestige_coin",
+      "resolution": {
+        "classname": "prefab:collectible",
+        "descriptionToken": "own",
+        "itemSlot": "unresolved",
+        "itemTypeName": "prefab:collectible",
+        "nameToken": "own"
+      }
+    },
+    {
+      "classname": "collectible_item",
+      "def_index": 5185,
+      "description_token": "#CSGO_Collectible_Desc_GlobalGeneral2027",
+      "is_default": false,
+      "item_slot": "",
+      "item_type_name": "#CSGO_Type_Collectible",
+      "name": "prestige coin 2027 level 4",
+      "name_token": "#CSGO_Collectible_GlobalGeneral2027",
+      "prefab_id": "prestige_coin",
+      "resolution": {
+        "classname": "prefab:collectible",
+        "descriptionToken": "own",
+        "itemSlot": "unresolved",
+        "itemTypeName": "prefab:collectible",
+        "nameToken": "own"
+      }
+    },
+    {
+      "classname": "collectible_item",
+      "def_index": 5186,
+      "description_token": "#CSGO_Collectible_Desc_GlobalGeneral2027",
+      "is_default": false,
+      "item_slot": "",
+      "item_type_name": "#CSGO_Type_Collectible",
+      "name": "prestige coin 2027 level 5",
+      "name_token": "#CSGO_Collectible_GlobalGeneral2027",
+      "prefab_id": "prestige_coin",
+      "resolution": {
+        "classname": "prefab:collectible",
+        "descriptionToken": "own",
+        "itemSlot": "unresolved",
+        "itemTypeName": "prefab:collectible",
+        "nameToken": "own"
+      }
+    },
+    {
+      "classname": "collectible_item",
+      "def_index": 5187,
+      "description_token": "#CSGO_Collectible_Desc_GlobalGeneral2027",
+      "is_default": false,
+      "item_slot": "",
+      "item_type_name": "#CSGO_Type_Collectible",
+      "name": "prestige coin 2027 level 6",
+      "name_token": "#CSGO_Collectible_GlobalGeneral2027",
+      "prefab_id": "prestige_coin",
+      "resolution": {
+        "classname": "prefab:collectible",
+        "descriptionToken": "own",
+        "itemSlot": "unresolved",
+        "itemTypeName": "prefab:collectible",
+        "nameToken": "own"
+      }
+    },
+    {
+      "classname": "collectible_item",
       "def_index": 1306,
       "description_token": "#quest_desc",
       "is_default": false,
@@ -38856,6 +38982,14 @@
       "item_type_name": "",
       "name_token": "",
       "parent_prefab": "singapore2026_sticker_capsule_prefab"
+    },
+    {
+      "classname": "",
+      "id": "singapore2026_sticker_pricing_data",
+      "item_slot": "",
+      "item_type_name": "",
+      "name_token": "",
+      "parent_prefab": "volatile_pricing_stickercap_2050"
     },
     {
       "classname": "",

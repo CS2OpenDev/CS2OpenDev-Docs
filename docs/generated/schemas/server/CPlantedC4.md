@@ -8,7 +8,7 @@ kind: class
 
 # CPlantedC4
 
-> Source: **Build 27215354** · 2026-12-07 · `windows-x86_64` · schema `0.13.0`
+> Source: **Build 27459479** · 2026-12-17 · `windows-x86_64` · schema `0.13.0`
 
 Entity created when a Terrorist player successfully plants the bomb. Contains all state needed to track detonation, defuse progress, and whose responsibility it is.
 

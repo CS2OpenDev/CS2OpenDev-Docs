@@ -130,7 +130,7 @@ external header. `player_controller_and_pawn` has no single code: its
 `note` explains the bit-packing (controller id in the low byte, pawn index
 above it).
 
-## items.json (1287.1 KB) / paint_kits.json (189.6 KB) / sticker_kits.json (2738.0 KB) / music_kits.json (11.8 KB)
+## items.json (1291.6 KB) / paint_kits.json (189.6 KB) / sticker_kits.json (2743.2 KB) / music_kits.json (11.8 KB)
 
 `items[]`: `def_index`, `name` (upstream's own identifying `name` field,
 e.g. `weapon_ak47` -- previously dropped by the Markdown generator),
@@ -185,7 +185,7 @@ upstream record's `scope`/`source_file`/`properties` -- the same material
 that appeared as several disconnected table rows in the Markdown page is
 now one entry with several rows underneath it.
 
-## modules.json (47.3 KB)
+## modules.json (46.7 KB)
 
 Each binary carries its upstream `sha256` (previously dropped) and
 `schema_module`: the binary's path stem (e.g. `server` from
@@ -245,7 +245,7 @@ across the whole transition (which it is on this build), and
 `schema_history_anchor` links to the matching transition's anchor in
 `schema-history.json`.
 
-## schema-history.json (195.9 KB)
+## schema-history.json (196.3 KB)
 
 `transitions[]`: every recorded transition (from/to build, dates, op
 counts, `anchor`, `is_empty`). `detail[]`: full per-class field-op detail

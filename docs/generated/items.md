@@ -4,13 +4,13 @@ title: Items & Economy
 
 # Items & Economy
 
-> Source: **Build 27215354** · 2026-12-07 · `windows-x86_64` · schema `0.13.0`
+> Source: **Build 27459479** · 2026-12-17 · `windows-x86_64` · schema `0.13.0`
 
 Economy definitions extracted from the content pack's `items_game.txt`: weapon / equipment items, their prefabs, paint kits (skins), sticker kits, music kits, and the rarity / quality scales.  Name tokens (`#SFUI_*`, `#PaintKit_*`, …) resolve to display strings via the localization table.
 
 ## Items
 
-2091 item definitions.
+2098 item definitions.
 
 | defIndex | Name token | Classname | Prefab | Item type |
 |----------|------------|-----------|--------|-----------|
@@ -1571,6 +1571,12 @@ Economy definitions extracted from the content pack's `items_game.txt`: weapon /
 | 5179 | `#CSGO_Collectible_MapTokenPalacio` |  | `map_token` |  |
 | 5180 | `#CSGO_Collectible_MapTokenTransit` |  | `map_token` |  |
 | 5181 | `#CSGO_crate_community_37` |  | `volatile_pricing_gloves weapon_case_selfopening_collection` |  |
+| 5182 | `#CSGO_Collectible_GlobalGeneral2027` |  | `prestige_coin` |  |
+| 5183 | `#CSGO_Collectible_GlobalGeneral2027` |  | `prestige_coin` |  |
+| 5184 | `#CSGO_Collectible_GlobalGeneral2027` |  | `prestige_coin` |  |
+| 5185 | `#CSGO_Collectible_GlobalGeneral2027` |  | `prestige_coin` |  |
+| 5186 | `#CSGO_Collectible_GlobalGeneral2027` |  | `prestige_coin` |  |
+| 5187 | `#CSGO_Collectible_GlobalGeneral2027` |  | `prestige_coin` |  |
 | 5200 | `#CSGO_CustomPlayer_t_map_based` |  | `customplayer` |  |
 | 5201 | `#CSGO_CustomPlayer_t_map_based` |  | `customplayer` |  |
 | 5202 | `#CSGO_CustomPlayer_t_map_based` |  | `customplayer` |  |
@@ -1736,7 +1742,7 @@ Economy definitions extracted from the content pack's `items_game.txt`: weapon /
 | 5413 | `#CSGO_TournamentJournal_singapore2026_Silver` |  | `singapore2026_tournament_journal_prefab` |  |
 | 5414 | `#CSGO_TournamentJournal_singapore2026_Gold` |  | `singapore2026_tournament_journal_prefab` |  |
 | 5415 | `#CSGO_TournamentJournal_singapore2026_Crystal` |  | `singapore2026_tournament_journal_prefab` |  |
-| 5416 | `#CSGO_crate_sticker_pack_singapore2026_all` |  | `singapore2026_sticker_capsule_prefab_volatile volatile_pricing_stickercap_2050` |  |
+| 5416 | `#CSGO_crate_sticker_pack_singapore2026_all` |  | `singapore2026_sticker_capsule_prefab_volatile singapore2026_sticker_pricing_data` |  |
 | 5417 | `#CSGO_crate_sticker_pack_singapore2026_orgs` |  | `singapore2026_sticker_capsule_prefab` |  |
 | 5418 | `#CSGO_crate_signature_pack_singapore2026_group_players` |  | `singapore2026_signature_capsule_prefab` |  |
 | 5419 | `#CSGO_CollectibleCoin_singapore2026_Champion` |  | `majors_trophy` |  |
@@ -1744,6 +1750,7 @@ Economy definitions extracted from the content pack's `items_game.txt`: weapon /
 | 5421 | `#CSGO_CollectibleCoin_singapore2026_Semifinalist` |  | `majors_trophy` |  |
 | 5422 | `#CSGO_CollectibleCoin_singapore2026_Quarterfinalist` |  | `majors_trophy` |  |
 | 5423 | `#CSGO_crate_sticker_pack_singapore2026_all` |  | `singapore2026_sticker_capsule_prefab_volatile volatile_pricing_souvenirs_2050` |  |
+| 5425 | `#CSGO_crate_sticker_pack_singapore2026_all` |  | `singapore2026_sticker_capsule_prefab_volatile singapore2026_sticker_pricing_data` |  |
 | 5500 | `#CSGO_CustomPlayer_tm_balkan_variantf` |  | `customplayertradable` |  |
 | 5501 | `#CSGO_CustomPlayer_tm_balkan_varianti` |  | `customplayertradable` |  |
 | 5502 | `#CSGO_CustomPlayer_tm_balkan_variantg` |  | `customplayertradable` |  |
@@ -3602,7 +3609,7 @@ Economy definitions extracted from the content pack's `items_game.txt`: weapon /
 
 ## Sticker Kits
 
-12595 sticker kits.
+12615 sticker kits.
 
 | defIndex | Name | Item name token | Description |
 |----------|------|-----------------|-------------|
@@ -16201,6 +16208,26 @@ Economy definitions extracted from the content pack's `items_game.txt`: weapon /
 | 12616 | `singapore2026_signature_z4kr_foil` | `#StickerKit_singapore2026_signature_z4kr_foil` | `#StickerKit_desc_singapore2026_signature_z4kr_foil` |
 | 12617 | `singapore2026_signature_z4kr_holo` | `#StickerKit_singapore2026_signature_z4kr_holo` | `#StickerKit_desc_singapore2026_signature_z4kr_holo` |
 | 12618 | `singapore2026_signature_z4kr_gold` | `#StickerKit_singapore2026_signature_z4kr_gold` | `#StickerKit_desc_singapore2026_signature_z4kr_gold` |
+| 12711 | `singapore2026_signature_fallen_champion` | `#StickerKit_singapore2026_signature_fallen_champion` | `#StickerKit_desc_singapore2026_signature_fallen_champion` |
+| 12712 | `singapore2026_signature_fallen_foil_champion` | `#StickerKit_singapore2026_signature_fallen_foil_champion` | `#StickerKit_desc_singapore2026_signature_fallen_foil_champion` |
+| 12713 | `singapore2026_signature_fallen_holo_champion` | `#StickerKit_singapore2026_signature_fallen_holo_champion` | `#StickerKit_desc_singapore2026_signature_fallen_holo_champion` |
+| 12714 | `singapore2026_signature_fallen_gold_champion` | `#StickerKit_singapore2026_signature_fallen_gold_champion` | `#StickerKit_desc_singapore2026_signature_fallen_gold_champion` |
+| 12715 | `singapore2026_signature_kscerato_champion` | `#StickerKit_singapore2026_signature_kscerato_champion` | `#StickerKit_desc_singapore2026_signature_kscerato_champion` |
+| 12716 | `singapore2026_signature_kscerato_foil_champion` | `#StickerKit_singapore2026_signature_kscerato_foil_champion` | `#StickerKit_desc_singapore2026_signature_kscerato_foil_champion` |
+| 12717 | `singapore2026_signature_kscerato_holo_champion` | `#StickerKit_singapore2026_signature_kscerato_holo_champion` | `#StickerKit_desc_singapore2026_signature_kscerato_holo_champion` |
+| 12718 | `singapore2026_signature_kscerato_gold_champion` | `#StickerKit_singapore2026_signature_kscerato_gold_champion` | `#StickerKit_desc_singapore2026_signature_kscerato_gold_champion` |
+| 12719 | `singapore2026_signature_molodoy_champion` | `#StickerKit_singapore2026_signature_molodoy_champion` | `#StickerKit_desc_singapore2026_signature_molodoy_champion` |
+| 12720 | `singapore2026_signature_molodoy_foil_champion` | `#StickerKit_singapore2026_signature_molodoy_foil_champion` | `#StickerKit_desc_singapore2026_signature_molodoy_foil_champion` |
+| 12721 | `singapore2026_signature_molodoy_holo_champion` | `#StickerKit_singapore2026_signature_molodoy_holo_champion` | `#StickerKit_desc_singapore2026_signature_molodoy_holo_champion` |
+| 12722 | `singapore2026_signature_molodoy_gold_champion` | `#StickerKit_singapore2026_signature_molodoy_gold_champion` | `#StickerKit_desc_singapore2026_signature_molodoy_gold_champion` |
+| 12723 | `singapore2026_signature_yekindar_champion` | `#StickerKit_singapore2026_signature_yekindar_champion` | `#StickerKit_desc_singapore2026_signature_yekindar_champion` |
+| 12724 | `singapore2026_signature_yekindar_foil_champion` | `#StickerKit_singapore2026_signature_yekindar_foil_champion` | `#StickerKit_desc_singapore2026_signature_yekindar_foil_champion` |
+| 12725 | `singapore2026_signature_yekindar_holo_champion` | `#StickerKit_singapore2026_signature_yekindar_holo_champion` | `#StickerKit_desc_singapore2026_signature_yekindar_holo_champion` |
+| 12726 | `singapore2026_signature_yekindar_gold_champion` | `#StickerKit_singapore2026_signature_yekindar_gold_champion` | `#StickerKit_desc_singapore2026_signature_yekindar_gold_champion` |
+| 12727 | `singapore2026_signature_yuurih_champion` | `#StickerKit_singapore2026_signature_yuurih_champion` | `#StickerKit_desc_singapore2026_signature_yuurih_champion` |
+| 12728 | `singapore2026_signature_yuurih_foil_champion` | `#StickerKit_singapore2026_signature_yuurih_foil_champion` | `#StickerKit_desc_singapore2026_signature_yuurih_foil_champion` |
+| 12729 | `singapore2026_signature_yuurih_holo_champion` | `#StickerKit_singapore2026_signature_yuurih_holo_champion` | `#StickerKit_desc_singapore2026_signature_yuurih_holo_champion` |
+| 12730 | `singapore2026_signature_yuurih_gold_champion` | `#StickerKit_singapore2026_signature_yuurih_gold_champion` | `#StickerKit_desc_singapore2026_signature_yuurih_gold_champion` |
 
 ## Music Kits
 
@@ -16321,7 +16348,7 @@ Economy definitions extracted from the content pack's `items_game.txt`: weapon /
 
 ## Prefabs
 
-221 prefabs.
+222 prefabs.
 
 | id | Parent prefab | Classname | Item type |
 |----|---------------|-----------|-----------|
@@ -16477,6 +16504,7 @@ Economy definitions extracted from the content pack's `items_game.txt`: weapon /
 | `singapore2026_signature_capsule_prefab` | `singapore2026_sticker_capsule_prefab` |  |  |
 | `singapore2026_sticker_capsule_prefab` | `weapon_case_base` |  |  |
 | `singapore2026_sticker_capsule_prefab_volatile` | `singapore2026_sticker_capsule_prefab` |  |  |
+| `singapore2026_sticker_pricing_data` | `volatile_pricing_stickercap_2050` |  |  |
 | `singapore2026_tournament_credits_prefab` | `season_tiers` |  |  |
 | `singapore2026_tournament_journal_prefab` | `fan_shield` |  |  |
 | `singapore2026_tournament_pass_prefab` | `fan_token singapore2026_sellable_item1` |  |  |

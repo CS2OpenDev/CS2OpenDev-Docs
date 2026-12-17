@@ -1,5 +1,5 @@
 {
-  "build_id": "27215354",
+  "build_id": "27459479",
   "counts": {
     "classes": 3458,
     "commands": 1141,
@@ -9,17 +9,17 @@
     "events": 289,
     "fields": 18701,
     "game_modes": 16,
-    "items": 2091,
+    "items": 2098,
     "maps": 24,
     "messages": 775,
-    "modules": 140,
+    "modules": 138,
     "music_kits": 110,
     "paint_kits": 1487,
     "proto_files": 41,
     "script_enums": 17,
     "script_hooks": 44,
     "script_types": 45,
-    "sticker_kits": 12595,
+    "sticker_kits": 12615,
     "surfaces": 303
   },
   "modules": [
@@ -257,8 +257,8 @@
   "note": "classes/enums/fields count distinct top-level entity names and their own declared fields; the modules[] list additionally counts client/server twin records (duplicates), so summing its per-module classes/enums can exceed the top-level totals above.",
   "platform": "windows-x86_64",
   "schema_version": "0.13.0",
-  "steam_date": "2026-12-07",
-  "steam_manifest_utc": "2026-12-07T21:57:34Z",
+  "steam_date": "2026-12-17",
+  "steam_manifest_utc": "2026-12-17T01:24:29Z",
   "tool_commit": "056455e9fe3921148e8b38581d7a7e45fd28e2cf",
   "tool_version": "0.13.0"
 }

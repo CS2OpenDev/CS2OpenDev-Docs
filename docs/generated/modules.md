@@ -4,9 +4,9 @@ title: Modules
 
 # Binary Modules
 
-> Source: **Build 27215354** · 2026-12-07 · `windows-x86_64` · schema `0.13.0`
+> Source: **Build 27459479** · 2026-12-17 · `windows-x86_64` · schema `0.13.0`
 
-140 binaries read for this build, each with its SHA-256, size, export / schema-registration counts, and the engine interface versions it resolved at load.
+138 binaries read for this build, each with its SHA-256, size, export / schema-registration counts, and the engine interface versions it resolved at load.
 
 | Path | Size | Exports | Schema regs | Interfaces |
 |------|------|---------|-------------|------------|
@@ -32,9 +32,8 @@ title: Modules
 | `game/bin/win64/bugreporter_filequeue.dll` | 167576 | 3 | 0 |  |
 | `game/bin/win64/cairo.dll` | 1271960 | 325 | 0 |  |
 | `game/bin/win64/d3dcompiler_47.dll` | 4346120 | 29 | 0 |  |
-| `game/bin/win64/dbghelp.dll` | 1558912 | 203 | 0 |  |
 | `game/bin/win64/embree3.dll` | 21996904 | 117 | 0 |  |
-| `game/bin/win64/engine2.dll` | 7457432 | 43 | 4 | `EngineServiceMgr001`, `GameResourceServiceClientV001`, `HostStateMgr001`, `NetworkClientService_001`, `NetworkServerService_001`, `Source2EngineToClient001`, `Source2EngineToServer001` |
+| `game/bin/win64/engine2.dll` | 7457944 | 43 | 4 | `EngineServiceMgr001`, `GameResourceServiceClientV001`, `HostStateMgr001`, `NetworkClientService_001`, `NetworkServerService_001`, `Source2EngineToClient001`, `Source2EngineToServer001` |
 | `game/bin/win64/exportsystem.dll` | 3682456 | 6 | 0 |  |
 | `game/bin/win64/filesystem_stdio.dll` | 2260120 | 6 | 0 | `VAsyncFileSystem2_001`, `VFileSystem017` |
 | `game/bin/win64/gfsdk_aftermath_lib.x64.dll` | 5736000 | 43 | 0 |  |
@@ -47,26 +46,26 @@ title: Modules
 | `game/bin/win64/libavresample-4.dll` | 756584 | 21 | 0 |  |
 | `game/bin/win64/libavutil-56.dll` | 1572712 | 547 | 0 |  |
 | `game/bin/win64/libfbxsdk_2020_3_1.dll` | 9950568 | 11378 | 0 |  |
-| `game/bin/win64/libfontconfig-1.dll` | 492904 | 196 | 0 |  |
+| `game/bin/win64/libfontconfig-1.dll` | 492696 | 196 | 0 |  |
 | `game/bin/win64/libfreetype-6.dll` | 1069928 | 278 | 0 |  |
-| `game/bin/win64/libglib-2.0-0.dll` | 1549160 | 1609 | 0 |  |
-| `game/bin/win64/libgmodule-2.0-0.dll` | 100712 | 8 | 0 |  |
-| `game/bin/win64/libgobject-2.0-0.dll` | 334696 | 428 | 0 |  |
-| `game/bin/win64/libgthread-2.0-0.dll` | 94568 | 2 | 0 |  |
-| `game/bin/win64/libmpg123-0.dll` | 352192 | 136 | 0 |  |
+| `game/bin/win64/libglib-2.0-0.dll` | 1548952 | 1609 | 0 |  |
+| `game/bin/win64/libgmodule-2.0-0.dll` | 100504 | 8 | 0 |  |
+| `game/bin/win64/libgobject-2.0-0.dll` | 334488 | 428 | 0 |  |
+| `game/bin/win64/libgthread-2.0-0.dll` | 94360 | 2 | 0 |  |
+| `game/bin/win64/libmpg123-0.dll` | 351984 | 136 | 0 |  |
 | `game/bin/win64/libpango-1.0-0.dll` | 400744 | 405 | 0 |  |
 | `game/bin/win64/libpangoft2-1.0-0.dll` | 389992 | 85 | 0 |  |
 | `game/bin/win64/libswscale-5.dll` | 1283432 | 34 | 0 |  |
 | `game/bin/win64/localize.dll` | 382104 | 8 | 0 |  |
-| `game/bin/win64/materialsystem2.dll` | 1429144 | 6 | 0 | `TextLayout_001`, `VMaterialSystem2_001` |
+| `game/bin/win64/materialsystem2.dll` | 1560216 | 6 | 0 | `TextLayout_001`, `VMaterialSystem2_001` |
 | `game/bin/win64/meshsystem.dll` | 1664664 | 6 | 0 |  |
 | `game/bin/win64/modeldoc_utils.dll` | 16949400 | 6 | 68 |  |
 | `game/bin/win64/navsystem.dll` | 1314968 | 6 | 0 |  |
-| `game/bin/win64/networksystem.dll` | 2819224 | 6 | 0 | `FlattenedSerializersVersion001`, `NetworkMessagesVersion001`, `NetworkSystemVersion001`, `SerializedEntitiesVersion001` |
+| `game/bin/win64/networksystem.dll` | 2820248 | 6 | 0 | `FlattenedSerializersVersion001`, `NetworkMessagesVersion001`, `NetworkSystemVersion001`, `SerializedEntitiesVersion001` |
 | `game/bin/win64/p4lib.dll` | 147608 | 3 | 0 |  |
 | `game/bin/win64/panorama.dll` | 6108824 | 7 | 0 | `PanoramaUIEngine001` |
 | `game/bin/win64/panorama_text_pango.dll` | 2997912 | 7 | 0 |  |
-| `game/bin/win64/panoramauiclient.dll` | 2746520 | 6 | 0 | `PanoramaUIClient001` |
+| `game/bin/win64/panoramauiclient.dll` | 2743960 | 6 | 0 | `PanoramaUIClient001` |
 | `game/bin/win64/particles.dll` | 6459544 | 6 | 68 | `ParticleSystemMgr003` |
 | `game/bin/win64/phonon.dll` | 53322904 | 418 | 0 |  |
 | `game/bin/win64/phonon4.dll` | 567656 | 616 | 0 |  |
@@ -74,7 +73,7 @@ title: Modules
 | `game/bin/win64/pi_level_zero.dll` | 831616 | 332 | 0 |  |
 | `game/bin/win64/pi_win_proxy_loader.dll` | 95360 | 2 | 0 |  |
 | `game/bin/win64/propertyeditor.dll` | 1522840 | 6 | 0 |  |
-| `game/bin/win64/pulse_system.dll` | 2032792 | 6 | 102 | `IPulseSystem_001` |
+| `game/bin/win64/pulse_system.dll` | 2032280 | 6 | 102 | `IPulseSystem_001` |
 | `game/bin/win64/qt5_plugins/imageformats/qgif.dll` | 112640 | 2 | 0 |  |
 | `game/bin/win64/qt5_plugins/imageformats/qico.dll` | 110592 | 2 | 0 |  |
 | `game/bin/win64/qt5_plugins/imageformats/qjpeg.dll` | 550400 | 2 | 0 |  |
@@ -83,15 +82,15 @@ title: Modules
 | `game/bin/win64/qt5_plugins/platforms/qwindows.dll` | 1616384 | 2 | 0 |  |
 | `game/bin/win64/qt5_plugins/styles/qwindowsvistastyle.dll` | 231424 | 2 | 0 |  |
 | `game/bin/win64/qtadvanceddocking-qt5.dll` | 828928 | 739 | 0 |  |
-| `game/bin/win64/rendersystemdx11.dll` | 4546200 | 49 | 0 | `RenderDeviceMgr001`, `RenderUtils_001` |
+| `game/bin/win64/rendersystemdx11.dll` | 4545688 | 49 | 0 | `RenderDeviceMgr001`, `RenderUtils_001` |
 | `game/bin/win64/rendersystemempty.dll` | 1774744 | 6 | 0 |  |
 | `game/bin/win64/rendersystemvulkan.dll` | 6249624 | 58 | 0 | `RenderDeviceMgr001`, `RenderUtils_001` |
-| `game/bin/win64/resourcecompiler.dll` | 56358040 | 6 | 73 |  |
+| `game/bin/win64/resourcecompiler.dll` | 56358552 | 6 | 73 |  |
 | `game/bin/win64/resourcesystem.dll` | 532632 | 6 | 0 | `ResourceSystem013` |
 | `game/bin/win64/scenefilecache.dll` | 1297048 | 6 | 0 |  |
-| `game/bin/win64/scenesystem.dll` | 7094936 | 6 | 0 | `SceneSystem_002`, `SceneUtils_001` |
+| `game/bin/win64/scenesystem.dll` | 7094424 | 6 | 0 | `SceneSystem_002`, `SceneUtils_001` |
 | `game/bin/win64/schemasystem.dll` | 445592 | 6 | 0 |  |
-| `game/bin/win64/smartprops.dll` | 1511576 | 6 | 0 |  |
+| `game/bin/win64/smartprops.dll` | 1512088 | 6 | 0 |  |
 | `game/bin/win64/soundsystem.dll` | 5839000 | 42 | 0 | `SoundSystem001` |
 | `game/bin/win64/steam_api64.dll` | 317080 | 1046 | 0 |  |
 | `game/bin/win64/steamaudio.dll` | 3545752 | 6 | 0 |  |
@@ -102,14 +101,13 @@ title: Modules
 | `game/bin/win64/subtools/soundviewer_subtool.dll` | 418968 | 6 | 0 |  |
 | `game/bin/win64/subtools/vprof_subtool.dll` | 338584 | 6 | 0 |  |
 | `game/bin/win64/sycl7.dll` | 4600960 | 5104 | 0 |  |
-| `game/bin/win64/symsrv.dll` | 149264 | 30 | 0 |  |
 | `game/bin/win64/tbb12.dll` | 319616 | 95 | 0 |  |
 | `game/bin/win64/tbbbind.dll` | 47744 | 7 | 0 |  |
 | `game/bin/win64/tbbbind_2_0.dll` | 47744 | 7 | 0 |  |
 | `game/bin/win64/tbbbind_2_5.dll` | 48768 | 7 | 0 |  |
-| `game/bin/win64/tier0.dll` | 3979416 | 2625 | 0 |  |
+| `game/bin/win64/tier0.dll` | 5157528 | 2671 | 0 |  |
 | `game/bin/win64/toolframework2.dll` | 13708952 | 6 | 0 |  |
-| `game/bin/win64/tools/cs2_item_editor.dll` | 6684312 | 6 | 0 |  |
+| `game/bin/win64/tools/cs2_item_editor.dll` | 6683800 | 6 | 0 |  |
 | `game/bin/win64/tools/cs2_workshop_manager.dll` | 2348184 | 6 | 0 |  |
 | `game/bin/win64/tools/hammer.dll` | 39615128 | 6 | 72 |  |
 | `game/bin/win64/tools/met.dll` | 4785816 | 6 | 66 |  |
@@ -137,7 +135,7 @@ title: Modules
 | `game/bin/win64/vrad3.dll` | 3268248 | 6 | 0 |  |
 | `game/bin/win64/vscript.dll` | 1352856 | 183 | 0 |  |
 | `game/bin/win64/worldrenderer.dll` | 2029720 | 6 | 4 | `WorldRendererMgr001` |
-| `game/csgo/bin/win64/client.dll` | 39173784 | 6 | 516 | `Source2Client002`, `Source2ClientConfig001`, `Source2ClientPrediction001`, `Source2ClientUI001` |
+| `game/csgo/bin/win64/client.dll` | 39175832 | 6 | 516 | `Source2Client002`, `Source2ClientConfig001`, `Source2ClientPrediction001`, `Source2ClientUI001` |
 | `game/csgo/bin/win64/host.dll` | 1388184 | 6 | 0 | `GameSystem2HostHook`, `Source2Host001` |
 | `game/csgo/bin/win64/matchmaking.dll` | 1888920 | 6 | 0 | `MATCHFRAMEWORK_001` |
 | `game/csgo/bin/win64/modtools.dll` | 17968792 | 6 | 0 | `Source2ModTools001` |

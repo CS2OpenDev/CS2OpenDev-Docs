@@ -8,7 +8,7 @@ kind: class
 
 # CTestDomainDerived_Cursor
 
-> Source: **Build 27215354** · 2026-12-07 · `windows-x86_64` · schema `0.13.0`
+> Source: **Build 27459479** · 2026-12-17 · `windows-x86_64` · schema `0.13.0`
 
 **Kind:** class · **Size:** 224 bytes (`0xe0`) · **Align:** n/a (unspecified) · **Module:** pulse_system
 

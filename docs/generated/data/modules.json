@@ -20,7 +20,7 @@
       ],
       "schema_module": "animationsystem",
       "schema_registration_count": 69,
-      "sha256": "e666be2327856e04e81a666c4dd1d9c0274f367317edb15a93a4ab93da3ea8fd",
+      "sha256": "ddb93ff64abc09dcde5f61d98b0214056a4ceea69b0a7b419c55e65c6e08a220",
       "stem": "animationsystem"
     },
     {
@@ -30,7 +30,7 @@
       "resolved_interfaces": [],
       "schema_module": null,
       "schema_registration_count": 66,
-      "sha256": "84878f157859f5a89b1eff09ac06bc78862fe909419bc02094c56ce0a4ceff27",
+      "sha256": "2149280d562aad6034dcf951062d33b3b28b20c257c0cb0d7d51c472efd374a1",
       "stem": "assetbrowser"
     },
     {
@@ -40,7 +40,7 @@
       "resolved_interfaces": [],
       "schema_module": null,
       "schema_registration_count": 66,
-      "sha256": "ee699c082dfc57f4acb5916be833df7bd4c7134cc3c2a260597f9de1a61b3786",
+      "sha256": "2eae241f428e5e04e048096192dd697ad423765818cc0ad48878fb02e29cceb7",
       "stem": "assetpreview"
     },
     {
@@ -50,7 +50,7 @@
       "resolved_interfaces": [],
       "schema_module": null,
       "schema_registration_count": 73,
-      "sha256": "73654fde63793e9560ffe60b72087a1c51fec6e270b1de0bd77a5b509d0a716c",
+      "sha256": "9db9a886c95dfbc5bbdb2f5d1e63e9b0b65e7259b45e1b86bf479199220ccfb9",
       "stem": "assetrename"
     },
     {
@@ -60,7 +60,7 @@
       "resolved_interfaces": [],
       "schema_module": null,
       "schema_registration_count": 0,
-      "sha256": "a83f1c864b96925f5b455cf2b5e496f01ac75a33f3918ecf1e13c63403247b2e",
+      "sha256": "bdc31b7800494880fc282a952b826d12f7db72a301f012d91e9fbb5852d1f79d",
       "stem": "assetsystem"
     },
     {
@@ -90,7 +90,7 @@
       "resolved_interfaces": [],
       "schema_module": null,
       "schema_registration_count": 0,
-      "sha256": "03cddfc7db62863a767bce90c62e80c23a4c53cc6280e00018a2c7b0f94a81ce",
+      "sha256": "a7bc5f96a62a339439f11876b98c896116d59d47690b6c6806ebf09f53407d31",
       "stem": "bugreporter_filequeue"
     },
     {
@@ -114,16 +114,6 @@
       "stem": "d3dcompiler_47"
     },
     {
-      "export_count": 203,
-      "file_size": "1558912",
-      "path": "game/bin/win64/dbghelp.dll",
-      "resolved_interfaces": [],
-      "schema_module": null,
-      "schema_registration_count": 0,
-      "sha256": "13f0c74845318b52b76e6000564b1a99c37de48422b44ac74d034fa222c65a23",
-      "stem": "dbghelp"
-    },
-    {
       "export_count": 117,
       "file_size": "21996904",
       "path": "game/bin/win64/embree3.dll",
@@ -135,7 +125,7 @@
     },
     {
       "export_count": 43,
-      "file_size": "7457432",
+      "file_size": "7457944",
       "path": "game/bin/win64/engine2.dll",
       "resolved_interfaces": [
         "EngineServiceMgr001",
@@ -148,7 +138,7 @@
       ],
       "schema_module": "engine2",
       "schema_registration_count": 4,
-      "sha256": "8db14ab85e412fc481b9f43c9cba503abb991bca006fec69a677c82ba5d31cb1",
+      "sha256": "59de55b55ab138f7a24e0338fda0747626ac74ed43dd9c06ebc5893ae782bac2",
       "stem": "engine2"
     },
     {
@@ -158,7 +148,7 @@
       "resolved_interfaces": [],
       "schema_module": null,
       "schema_registration_count": 0,
-      "sha256": "06e121a34ddb7f7b963352c18c0c0baf1dbe6f9cd3d4998bc515e06c680c98f7",
+      "sha256": "a070b6b26e42882562a076026a8696dabc24f53e30e5bb70cf667c32ef903207",
       "stem": "exportsystem"
     },
     {
@@ -171,7 +161,7 @@
       ],
       "schema_module": null,
       "schema_registration_count": 0,
-      "sha256": "11e90baea962399a08f0c84a67144228f75db965b5a3462a435c22f8f8a42199",
+      "sha256": "00456b69e3394f3b0b833bde6c93daae7bd87b8dd79345f90748fcf15df3f076",
       "stem": "filesystem_stdio"
     },
     {
@@ -191,7 +181,7 @@
       "resolved_interfaces": [],
       "schema_module": null,
       "schema_registration_count": 0,
-      "sha256": "65360759f139bc8fbbf448b255b807ccbb4d4aa541bba0d2bba3164a10f765c8",
+      "sha256": "89ea47ce47364fbe775ccba59b6c065fdc7bdb9a8cef03bf7f4a621b3496be00",
       "stem": "helpsystem"
     },
     {
@@ -201,7 +191,7 @@
       "resolved_interfaces": [],
       "schema_module": null,
       "schema_registration_count": 0,
-      "sha256": "01b01d7f91469dd239466de9b5608cbd5e39096c881126c765a2332477d09b52",
+      "sha256": "12049ac9ed1d441fe54e8e9803777669682d9c471b7f670e3276671ebff353c5",
       "stem": "imemanager"
     },
     {
@@ -213,7 +203,7 @@
       ],
       "schema_module": null,
       "schema_registration_count": 0,
-      "sha256": "bcfc9c7289579aab70a33bc12f3e20545d5880e52f98dc65d80e25d89df653f5",
+      "sha256": "12eac8374dc8039e10ca95314512a304f8ac40dd1050a98cb25769665b5b3d12",
       "stem": "inputsystem"
     },
     {
@@ -278,12 +268,12 @@
     },
     {
       "export_count": 196,
-      "file_size": "492904",
+      "file_size": "492696",
       "path": "game/bin/win64/libfontconfig-1.dll",
       "resolved_interfaces": [],
       "schema_module": null,
       "schema_registration_count": 0,
-      "sha256": "209507f621bf5cd09422a4d9cf2a027af0f7aa7cf7c9dc82fd98ef4b86b4bc46",
+      "sha256": "b089f1925c0b181c14ad38df92ad23dc29cab200ebeb09b96e1041c6d63dfda0",
       "stem": "libfontconfig-1"
     },
     {
@@ -298,52 +288,52 @@
     },
     {
       "export_count": 1609,
-      "file_size": "1549160",
+      "file_size": "1548952",
       "path": "game/bin/win64/libglib-2.0-0.dll",
       "resolved_interfaces": [],
       "schema_module": null,
       "schema_registration_count": 0,
-      "sha256": "a23990999e3f5ae299e104b01d70fcf0a035064058dbcc18e6f3ba2ce0431013",
+      "sha256": "9b807e0eb21396d5d39e6424aae238ec1a82c653229eb852bb7ed6beb46500bd",
       "stem": "libglib-2.0-0"
     },
     {
       "export_count": 8,
-      "file_size": "100712",
+      "file_size": "100504",
       "path": "game/bin/win64/libgmodule-2.0-0.dll",
       "resolved_interfaces": [],
       "schema_module": null,
       "schema_registration_count": 0,
-      "sha256": "351d05acc97d19ea348a69a844b3d959a02ed6189357b8d8d65eb70b7f68e537",
+      "sha256": "82bb37f533a181f1ff9e847fcaa85a210cbad21d6b56c261aaf09884d3571329",
       "stem": "libgmodule-2.0-0"
     },
     {
       "export_count": 428,
-      "file_size": "334696",
+      "file_size": "334488",
       "path": "game/bin/win64/libgobject-2.0-0.dll",
       "resolved_interfaces": [],
       "schema_module": null,
       "schema_registration_count": 0,
-      "sha256": "166ce8496289ebe41cd624e24ba99a5856402141d1f095359314d853581ab22a",
+      "sha256": "6b7f58d959978cda9e0f36c4fea1b1f80ee848b3f9aaa485891e313943f5eb35",
       "stem": "libgobject-2.0-0"
     },
     {
       "export_count": 2,
-      "file_size": "94568",
+      "file_size": "94360",
       "path": "game/bin/win64/libgthread-2.0-0.dll",
       "resolved_interfaces": [],
       "schema_module": null,
       "schema_registration_count": 0,
-      "sha256": "6dea26270e891756ca78422c289cf77c6780194e541598ff91c3b73c124c249c",
+      "sha256": "91a0a9b14a54a377e1372dbba2a5cd92db868ba75c52dc5368dff719e71da6d0",
       "stem": "libgthread-2.0-0"
     },
     {
       "export_count": 136,
-      "file_size": "352192",
+      "file_size": "351984",
       "path": "game/bin/win64/libmpg123-0.dll",
       "resolved_interfaces": [],
       "schema_module": null,
       "schema_registration_count": 0,
-      "sha256": "24e71004d29377b42a5145acdac4195da073a3a0b8e96d9a37b286fb09b2cba7",
+      "sha256": "3bb74e90e63502ff7fc32a86d846db8b9341aa41d21a91d01732e4369d58c088",
       "stem": "libmpg123-0"
     },
     {
@@ -383,12 +373,12 @@
       "resolved_interfaces": [],
       "schema_module": null,
       "schema_registration_count": 0,
-      "sha256": "34d0a5b594687f335bc82b66651021943bc5a502431d64727f9d12bfcef938d0",
+      "sha256": "27a6827c674ebdd077c58f354a6ef54e97fb2be9c3251960a943ba445b8162e6",
       "stem": "localize"
     },
     {
       "export_count": 6,
-      "file_size": "1429144",
+      "file_size": "1560216",
       "path": "game/bin/win64/materialsystem2.dll",
       "resolved_interfaces": [
         "TextLayout_001",
@@ -396,7 +386,7 @@
       ],
       "schema_module": "materialsystem2",
       "schema_registration_count": 0,
-      "sha256": "2cd59750aec326ecfc49e93bd8064071e00b718b45600689c848f30090f47ae6",
+      "sha256": "52af7bda08a78abe895e918973a25f4b9e96a79717c284947ee1977615363765",
       "stem": "materialsystem2"
     },
     {
@@ -406,7 +396,7 @@
       "resolved_interfaces": [],
       "schema_module": null,
       "schema_registration_count": 0,
-      "sha256": "512cdd932f90e9b629821f32a4ba5e41d02e6a709f238e7e2e0e112b0dfd8e3d",
+      "sha256": "69506c5eac631620d83bb88ecdfffb764480e27a7e15ccd3a106eada3fb18810",
       "stem": "meshsystem"
     },
     {
@@ -416,7 +406,7 @@
       "resolved_interfaces": [],
       "schema_module": null,
       "schema_registration_count": 68,
-      "sha256": "bdd6b6be8559daa2ba2794009a62ebfc345c0762bc26ac1222175790db55a305",
+      "sha256": "9edd973048e9151f86421e5d9c3b36386064f9d1de41c9276b34acc580b9d763",
       "stem": "modeldoc_utils"
     },
     {
@@ -426,12 +416,12 @@
       "resolved_interfaces": [],
       "schema_module": null,
       "schema_registration_count": 0,
-      "sha256": "7d9b616afce494379206fe3c4bad6ce994952e4795fd854961b2fdf5ebca6d77",
+      "sha256": "229add2a842f7b9415152dec1b3da98630cb5d307cef580756cf53369cfdb7b1",
       "stem": "navsystem"
     },
     {
       "export_count": 6,
-      "file_size": "2819224",
+      "file_size": "2820248",
       "path": "game/bin/win64/networksystem.dll",
       "resolved_interfaces": [
         "FlattenedSerializersVersion001",
@@ -441,7 +431,7 @@
       ],
       "schema_module": "networksystem",
       "schema_registration_count": 0,
-      "sha256": "1359574ff1edcfc038ddff423f8d21e5c2f58dd3b762bc16a7334334d2c84dc6",
+      "sha256": "28adf14bb098a31bc4b1810959bcb712ca9e68dfc3ba365e4c0fe68aff0318a9",
       "stem": "networksystem"
     },
     {
@@ -511,7 +501,7 @@
       "resolved_interfaces": [],
       "schema_module": null,
       "schema_registration_count": 0,
-      "sha256": "656411736048b94928ec7813109203f3f1fd5ce307aa2e4a53396c95d9cf05eb",
+      "sha256": "81361b6804ba7376052c3652120725d4f8cd195c9a12eee7b94b97e14850f615",
       "stem": "p4lib"
     },
     {
@@ -523,7 +513,7 @@
       ],
       "schema_module": null,
       "schema_registration_count": 0,
-      "sha256": "5b88e7873c1d860b6bfe06e949557142ac40b0a3c4ffdf990d591d7daa50bef6",
+      "sha256": "fc2a62423f1506535747be93eb8bfd7d3606845cd089d3ccb6dc25c3833d40a9",
       "stem": "panorama"
     },
     {
@@ -533,19 +523,19 @@
       "resolved_interfaces": [],
       "schema_module": null,
       "schema_registration_count": 0,
-      "sha256": "c3438c55f34d3409a9deb8c6db1a5dd42c0dc39b0c378e8971b3813f766d82e1",
+      "sha256": "87f0881df547d1b143b1136192414ab3278f3a92b9af3221be08fde548e8add7",
       "stem": "panorama_text_pango"
     },
     {
       "export_count": 6,
-      "file_size": "2746520",
+      "file_size": "2743960",
       "path": "game/bin/win64/panoramauiclient.dll",
       "resolved_interfaces": [
         "PanoramaUIClient001"
       ],
       "schema_module": null,
       "schema_registration_count": 0,
-      "sha256": "badf0e15c498fde11e4483ffa8ac135bd4efaee9ce7e2e66467a6106c98b6c04",
+      "sha256": "b0c601b3bbebb17ba3221f4f48298bbf62e36715695012afbf73b0df3e0d394c",
       "stem": "panoramauiclient"
     },
     {
@@ -557,7 +547,7 @@
       ],
       "schema_module": "particles",
       "schema_registration_count": 68,
-      "sha256": "efa26a202302f1b0714be5a235dcc97ffccaed0562db8c38dfb91c66cac4d4fd",
+      "sha256": "f5dfe9d7089d1e83c65e25b6716eecb8ceeb3615c618c3a7e3b7b139d4e33261",
       "stem": "particles"
     },
     {
@@ -587,7 +577,7 @@
       "resolved_interfaces": [],
       "schema_module": null,
       "schema_registration_count": 0,
-      "sha256": "7cc984c970b3ed753d12b273939f82e63081c84ca1d09cbf16db355b6fa84a44",
+      "sha256": "f82a9f7ef7e622a1753aa8452cd079ae8a1387b6b1f25a15736f256fa854c385",
       "stem": "physicsbuilder"
     },
     {
@@ -617,19 +607,19 @@
       "resolved_interfaces": [],
       "schema_module": null,
       "schema_registration_count": 0,
-      "sha256": "36165197d83cd423c39a86b7c4f83c44bc34d0d1b04b7a299a6263882bc78358",
+      "sha256": "a3926bbe067313fb5ef41a09410ef1f74a31559ceb51a9e61c0a7ee3121f6394",
       "stem": "propertyeditor"
     },
     {
       "export_count": 6,
-      "file_size": "2032792",
+      "file_size": "2032280",
       "path": "game/bin/win64/pulse_system.dll",
       "resolved_interfaces": [
         "IPulseSystem_001"
       ],
       "schema_module": "pulse_system",
       "schema_registration_count": 102,
-      "sha256": "00acf51792586ced9b7dc83bda778c7809e3726751ec8a033ad5068e9a6035a5",
+      "sha256": "cff7be0f8bfe57d7189a30b37b2ffa7782eb7813edd63f39590869896a3dd301",
       "stem": "pulse_system"
     },
     {
@@ -754,7 +744,7 @@
     },
     {
       "export_count": 49,
-      "file_size": "4546200",
+      "file_size": "4545688",
       "path": "game/bin/win64/rendersystemdx11.dll",
       "resolved_interfaces": [
         "RenderDeviceMgr001",
@@ -762,7 +752,7 @@
       ],
       "schema_module": "rendersystemdx11",
       "schema_registration_count": 0,
-      "sha256": "758b56debf2b4e74b2bfc4136fe0e138c3375a720414bb54c9ebfb8a927cc82b",
+      "sha256": "779e22cfb3d88fcf9e60473875d4828fb99cbe8d0f0e4d2fba1f122fe7c3b91b",
       "stem": "rendersystemdx11"
     },
     {
@@ -772,7 +762,7 @@
       "resolved_interfaces": [],
       "schema_module": null,
       "schema_registration_count": 0,
-      "sha256": "4623d379bca6a046baa755d5a1a26ccfb20980df1b3ab964df789d7d05755caa",
+      "sha256": "4e3bb0eba4d92fcc6e83b7c124a38a4e052e8b6a66487c2957976e82880b77f0",
       "stem": "rendersystemempty"
     },
     {
@@ -785,17 +775,17 @@
       ],
       "schema_module": null,
       "schema_registration_count": 0,
-      "sha256": "9040802041ff9d09fcbfc6d41b5bbee742654382530fa84883a055a02fa90787",
+      "sha256": "425e34cb5ce784e5b50055727a4952207f3126d11efe2d4ce0152a9ef89233aa",
       "stem": "rendersystemvulkan"
     },
     {
       "export_count": 6,
-      "file_size": "56358040",
+      "file_size": "56358552",
       "path": "game/bin/win64/resourcecompiler.dll",
       "resolved_interfaces": [],
       "schema_module": "resourcecompiler",
       "schema_registration_count": 73,
-      "sha256": "4e785f6056c3f9175301da2dcc567da8e059ee0c6afbc3903e4404d9cd42fdd6",
+      "sha256": "143d5669c866b083afd573b90fbad38264103e429228b2bd914a24f3294c97aa",
       "stem": "resourcecompiler"
     },
     {
@@ -807,7 +797,7 @@
       ],
       "schema_module": "resourcesystem",
       "schema_registration_count": 0,
-      "sha256": "f43974355fcc99c097dda5c2ab83257f090039d7e855e4f43b5c19e158902483",
+      "sha256": "015d634fb35b1d4abd114256bf627a5f1866ea7251b26b860568bc4956cae073",
       "stem": "resourcesystem"
     },
     {
@@ -817,12 +807,12 @@
       "resolved_interfaces": [],
       "schema_module": null,
       "schema_registration_count": 0,
-      "sha256": "7560510e3d71febf30d4a61c306d868bab136cf82850e0b34a3dce373e15d67d",
+      "sha256": "1343f76cabcc8fa7b19c270b76028a64dbd2b56850ece55b01b18db4431e8b9e",
       "stem": "scenefilecache"
     },
     {
       "export_count": 6,
-      "file_size": "7094936",
+      "file_size": "7094424",
       "path": "game/bin/win64/scenesystem.dll",
       "resolved_interfaces": [
         "SceneSystem_002",
@@ -830,7 +820,7 @@
       ],
       "schema_module": "scenesystem",
       "schema_registration_count": 0,
-      "sha256": "3d73e223e09da84d507f661316fd2d01c24f85d6403f3d8850dc4ab868103352",
+      "sha256": "d9f3e436ecb88231a292fdd5426cf322318c02458e8c1caa56323e8a2542bc56",
       "stem": "scenesystem"
     },
     {
@@ -840,7 +830,7 @@
       "resolved_interfaces": [],
       "schema_module": "schemasystem",
       "schema_registration_count": 0,
-      "sha256": "d7869c7e7a4214f14b199e5c4f154c8ac15e8aaea57942a5e5eda1a859409e21",
+      "sha256": "0dbae4d8936b3fb221e1738ba4b5d925205ba6de076241730ef856a26ae8cc8c",
       "stem": "schemasystem"
     },
     {
@@ -855,12 +845,12 @@
     },
     {
       "export_count": 6,
-      "file_size": "1511576",
+      "file_size": "1512088",
       "path": "game/bin/win64/smartprops.dll",
       "resolved_interfaces": [],
       "schema_module": null,
       "schema_registration_count": 0,
-      "sha256": "09c910b00ac435f20cc8cc79e6b3a0d1c26d3be95339aeca09bf5ea5cde7960e",
+      "sha256": "91d4c0720fc5dc536db1c588b8ba45f041f3273b6e1016e7b86332aa6d2ce648",
       "stem": "smartprops"
     },
     {
@@ -872,7 +862,7 @@
       ],
       "schema_module": "soundsystem",
       "schema_registration_count": 0,
-      "sha256": "8be73491a13ebe1147245ffc31a001944c53e3e56e6664e122390d5b2abf8c74",
+      "sha256": "175f3179d013658798f9c2b1b8359e136ee4a4999f1cb53b086490ee8b8bd58e",
       "stem": "soundsystem"
     },
     {
@@ -892,7 +882,7 @@
       "resolved_interfaces": [],
       "schema_module": "steamaudio",
       "schema_registration_count": 0,
-      "sha256": "6a6f416c95a71fad9f208d644a9b0fb7e1c6d2f520189f15854d4575ea03f387",
+      "sha256": "cc8d5e304ea8f78be26f4dce6c9fb7143e28405a90e0c3638197c8a8ea00737f",
       "stem": "steamaudio"
     },
     {
@@ -912,7 +902,7 @@
       "resolved_interfaces": [],
       "schema_module": null,
       "schema_registration_count": 0,
-      "sha256": "b6cf9745fe308227cda614bdf5c88db064d185d0f99a33c3e1567430f56f9c0f",
+      "sha256": "fa867db0cb214098c84b0f57238b4db2c242b46b4e0711a01146659346015635",
       "stem": "convarhelper_subtool"
     },
     {
@@ -922,7 +912,7 @@
       "resolved_interfaces": [],
       "schema_module": null,
       "schema_registration_count": 0,
-      "sha256": "c6fbe3edb5a2f6a23ca9525a3a1f8177a989a81d31317bc4623948276c63f696",
+      "sha256": "83c91cbc853d466afeee494f72a81def28afe628a97115927457576e6daf9f35",
       "stem": "dashboard_subtool"
     },
     {
@@ -932,7 +922,7 @@
       "resolved_interfaces": [],
       "schema_module": null,
       "schema_registration_count": 0,
-      "sha256": "60dea5a2623b68e1b4320789325cf0a5d9b4cd5311e1df5f944be7526a0ba2d8",
+      "sha256": "2a0eb9762e7ad1fadb7ed1fb68838951107ae54c8cba01f46bc1f71fef0c3c93",
       "stem": "netgraph_subtool"
     },
     {
@@ -942,7 +932,7 @@
       "resolved_interfaces": [],
       "schema_module": null,
       "schema_registration_count": 0,
-      "sha256": "ee51a93df77d7ad7e9db055dc99876f6b0c3b51e543492178db8381f0c1acea9",
+      "sha256": "b70aecf55d3e7c1590ab624da1f48fc3054315f33d41ad8b07b916fb416cb005",
       "stem": "soundviewer_subtool"
     },
     {
@@ -952,7 +942,7 @@
       "resolved_interfaces": [],
       "schema_module": null,
       "schema_registration_count": 0,
-      "sha256": "c355667d99bb4c22317f6d47edacd69451fb048ea5cb34fbe22b112fb0d77c18",
+      "sha256": "ebd0539d1438183cc34562d7c4ddb67a41b4e9b7b459e0c95b811e0ec0d4ffdd",
       "stem": "vprof_subtool"
     },
     {
@@ -964,16 +954,6 @@
       "schema_registration_count": 0,
       "sha256": "1b4a210d4a4eddae5912ab52ad980596517e5f8dae589878c0825507e11fa63b",
       "stem": "sycl7"
-    },
-    {
-      "export_count": 30,
-      "file_size": "149264",
-      "path": "game/bin/win64/symsrv.dll",
-      "resolved_interfaces": [],
-      "schema_module": null,
-      "schema_registration_count": 0,
-      "sha256": "c67be7d3f54d44ac264a18e33909482f1f8ca7b7fbaaf5659ef71ed9f8092c34",
-      "stem": "symsrv"
     },
     {
       "export_count": 95,
@@ -1016,13 +996,13 @@
       "stem": "tbbbind_2_5"
     },
     {
-      "export_count": 2625,
-      "file_size": "3979416",
+      "export_count": 2671,
+      "file_size": "5157528",
       "path": "game/bin/win64/tier0.dll",
       "resolved_interfaces": [],
       "schema_module": null,
       "schema_registration_count": 0,
-      "sha256": "0bcd160dfa72d9f97fbf85095d59baad18fca61f20d840e83a5bd9f7635d5c32",
+      "sha256": "5739de6115cbe50c8d275ef2c83811a0f84339d3f7d0c019e0670a30d66b20d4",
       "stem": "tier0"
     },
     {
@@ -1032,17 +1012,17 @@
       "resolved_interfaces": [],
       "schema_module": null,
       "schema_registration_count": 0,
-      "sha256": "c9f97fad6e8eb7551fbc99758045ec5a9e1d05699ce57aebe727d1375711d908",
+      "sha256": "95f26f53ede7b7a44ca479ea939f03a4de67e56bb7262f271fae70e065000742",
       "stem": "toolframework2"
     },
     {
       "export_count": 6,
-      "file_size": "6684312",
+      "file_size": "6683800",
       "path": "game/bin/win64/tools/cs2_item_editor.dll",
       "resolved_interfaces": [],
       "schema_module": null,
       "schema_registration_count": 0,
-      "sha256": "f0617e1d78aa8d242bfdeacbb42835d8015406eaffc38db0020051632084dc90",
+      "sha256": "fb3e155d82813a375876431aea9647b812f41f9ae1c99a7e448fd46f79e14095",
       "stem": "cs2_item_editor"
     },
     {
@@ -1052,7 +1032,7 @@
       "resolved_interfaces": [],
       "schema_module": null,
       "schema_registration_count": 0,
-      "sha256": "c6a3259192f44ee7ecbed39b5f87361d5bcdc5c01913d729c6bec780f5145db1",
+      "sha256": "62f0c3258f7ed491c37677fd10b41f0293731f1af481f5b645ce0028aa46a2f4",
       "stem": "cs2_workshop_manager"
     },
     {
@@ -1062,7 +1042,7 @@
       "resolved_interfaces": [],
       "schema_module": "hammer",
       "schema_registration_count": 72,
-      "sha256": "32c72c7a62b6719e646e6ec7aa29d630c58ec2db1b03f49179cad33c2acdbe40",
+      "sha256": "087c9d8160256bff4e201c091c8bff21fab746ca7331143b538bf429a7cb3154",
       "stem": "hammer"
     },
     {
@@ -1072,7 +1052,7 @@
       "resolved_interfaces": [],
       "schema_module": "met",
       "schema_registration_count": 66,
-      "sha256": "8f04cf9d19534f101fee4c38442c58bc234f6fb158d1b299c622d8e9873cb6df",
+      "sha256": "14d8403040e0a5ec7b9a19d807cbda1d7b10f0b7301a03111c432d74e7e60c71",
       "stem": "met"
     },
     {
@@ -1082,7 +1062,7 @@
       "resolved_interfaces": [],
       "schema_module": "modeldoc_editor",
       "schema_registration_count": 66,
-      "sha256": "72e917708d993c1b5746a48f058312296a0c99f3ff121b0d2b5e392f97c8fd30",
+      "sha256": "aa32d6bd94859f468c53000f2d2e33b41dfa293809753cc0d9a383a630966011",
       "stem": "modeldoc_editor"
     },
     {
@@ -1092,7 +1072,7 @@
       "resolved_interfaces": [],
       "schema_module": null,
       "schema_registration_count": 68,
-      "sha256": "3f5cf38f8a6c085ff0e116a9497340e5454065fafa79901c1e49bc250e478429",
+      "sha256": "6cec7ff3d03ce90d2569a66c187f921804c712620d61719225b4dbb7d8917466",
       "stem": "pet"
     },
     {
@@ -1102,7 +1082,7 @@
       "resolved_interfaces": [],
       "schema_module": null,
       "schema_registration_count": 66,
-      "sha256": "893bbea40881328b2ef5cb6b4a1bb779bf90272add82681d99b78371241f98d1",
+      "sha256": "cd078a76fe9d1c77e71059bd7f54f031bc91dd86faaaa7d52bf41b243902bee2",
       "stem": "postprocessingeditor"
     },
     {
@@ -1112,7 +1092,7 @@
       "resolved_interfaces": [],
       "schema_module": null,
       "schema_registration_count": 70,
-      "sha256": "3714dd7e4b8d1561b57412fe2104a4a64d854be1c7fbd9719cab5cc621def72c",
+      "sha256": "ce9af95be24647f24b2b03ec180f9bee6f97f342004b4d365fa3a5a34dc02c80",
       "stem": "sfm"
     },
     {
@@ -1122,7 +1102,7 @@
       "resolved_interfaces": [],
       "schema_module": null,
       "schema_registration_count": 0,
-      "sha256": "1f77727b81eed253e0680c5c887d7fd793e6a46ea26e70da886120c5358de079",
+      "sha256": "193487541882de03b5f786447472f5b537b59e4e27e8270bb8c458c7fa528c15",
       "stem": "subrecteditor"
     },
     {
@@ -1132,7 +1112,7 @@
       "resolved_interfaces": [],
       "schema_module": null,
       "schema_registration_count": 70,
-      "sha256": "79839049632550328f2fec9ccf881ab145220ec7a2ad39306a0b610cbe44614f",
+      "sha256": "a01f8a9d35fe8021c18ac88a6498c617c678c3d3561fd2095dcf4fc02abdc7b9",
       "stem": "toolscenenodes"
     },
     {
@@ -1202,7 +1182,7 @@
       "resolved_interfaces": [],
       "schema_module": null,
       "schema_registration_count": 0,
-      "sha256": "91e9323630cb29cad203c61957a9aeaecb0448804510e38a4c1c6ca1be0fe620",
+      "sha256": "f610bc846d9fc49042c426b21cfe7df14739ee31c09cfdf0bbba77020e99bcf4",
       "stem": "v8system"
     },
     {
@@ -1212,7 +1192,7 @@
       "resolved_interfaces": [],
       "schema_module": null,
       "schema_registration_count": 0,
-      "sha256": "0ead47acb68b7fa060da091cc779d4fcb0428a0caaaa0bf9188a306448621f90",
+      "sha256": "f091dced8205a71d38baf10a36f2386deeb0934edfe1941ec92e2de1994183ee",
       "stem": "valve_avi"
     },
     {
@@ -1222,7 +1202,7 @@
       "resolved_interfaces": [],
       "schema_module": null,
       "schema_registration_count": 0,
-      "sha256": "0924132dd7a153a27704848305d9e7ad1cd3c7d63c38a2a136103e4968b79455",
+      "sha256": "d4108b636f51fd99b24c8d0ec33d8aeadbaf38f858026f62aed6066ef5e882ac",
       "stem": "valve_webm"
     },
     {
@@ -1232,7 +1212,7 @@
       "resolved_interfaces": [],
       "schema_module": null,
       "schema_registration_count": 0,
-      "sha256": "175bb1e14dae7c927fe462e7d8a12ede2b0fe0b26993efcc58f1ebc6dc7729d7",
+      "sha256": "a3dc0a50f69b8637b0cb00eb9df8905e1aa423ff0f10dc46cf84cb24d498e66b",
       "stem": "valve_wmf"
     },
     {
@@ -1242,7 +1222,7 @@
       "resolved_interfaces": [],
       "schema_module": null,
       "schema_registration_count": 0,
-      "sha256": "1d00c43b9bd661ca88d7f50db961e4bf1c7a92431dc39cd5d51d357b572db6a9",
+      "sha256": "60bbdc8f4e8a38c41b4fddb526d1810f9958583ce8744dfa92dc5bf52b70ed01",
       "stem": "vconcomm"
     },
     {
@@ -1252,7 +1232,7 @@
       "resolved_interfaces": [],
       "schema_module": null,
       "schema_registration_count": 0,
-      "sha256": "37311cafc470c28ec625ccc11015b37a1d950ff7e096c61d1601179121df9cfc",
+      "sha256": "c959252d2fd2c1136deca9a9c3ef6089f34ce5db135a2dd1ee5ea4d6b5a5ec44",
       "stem": "vfx_dx11"
     },
     {
@@ -1272,7 +1252,7 @@
       "resolved_interfaces": [],
       "schema_module": null,
       "schema_registration_count": 0,
-      "sha256": "8a3a8d5ff62f09ebf2464e395397d41be785789316b974a4ce52104235cbfb52",
+      "sha256": "12bd5be2e23cb7952e4d9ecc1859a6f5d31f144ecb4ad8f83c15f8cc17ffafe5",
       "stem": "visbuilder"
     },
     {
@@ -1284,7 +1264,7 @@
       ],
       "schema_module": "vphysics2",
       "schema_registration_count": 0,
-      "sha256": "a1dfd1b8534e620cb6094a60d67f1e0b6eaf54d1a9559d1a01e542ba759cbe52",
+      "sha256": "8d999a079acb11d8e2c1ff891bf6c3aa82f286ad66505b25e3641a3397301750",
       "stem": "vphysics2"
     },
     {
@@ -1294,7 +1274,7 @@
       "resolved_interfaces": [],
       "schema_module": null,
       "schema_registration_count": 0,
-      "sha256": "6d762f6e3aad13f051f66a6196886eb120a9e1b5098eea0e8d9283ac93337e08",
+      "sha256": "be839cb138a57e87f066cf7d5f1827310f37946a3fa1df7e37dd2f7bcd78f965",
       "stem": "vrad3"
     },
     {
@@ -1304,7 +1284,7 @@
       "resolved_interfaces": [],
       "schema_module": null,
       "schema_registration_count": 0,
-      "sha256": "1638b08775482e3a4d01e2093f1b7575ca746d36705a0fbd49b317f6292f968a",
+      "sha256": "9c90042d9525e825802a40e8ddf61a4a2941ab028cfec9b19bcb4a0ab27ec38e",
       "stem": "vscript"
     },
     {
@@ -1316,12 +1296,12 @@
       ],
       "schema_module": "worldrenderer",
       "schema_registration_count": 4,
-      "sha256": "6fb802d58cb40411c10e3d1c85c8502078f5111a11b720809479d180e052343c",
+      "sha256": "8282cd5325c6db78e121de0a3c2ab2877d3cc2d2f3eb6168d5b2caedb674754d",
       "stem": "worldrenderer"
     },
     {
       "export_count": 6,
-      "file_size": "39173784",
+      "file_size": "39175832",
       "path": "game/csgo/bin/win64/client.dll",
       "resolved_interfaces": [
         "Source2Client002",
@@ -1331,7 +1311,7 @@
       ],
       "schema_module": "client",
       "schema_registration_count": 516,
-      "sha256": "1891432873aca046f415471bec2415410cba73c44baa9713db42c37f05475373",
+      "sha256": "edbc26e5cc465fd161cd5cd6f83c2ad2e6b549adc82b198431d2df671108c1df",
       "stem": "client"
     },
     {
@@ -1344,7 +1324,7 @@
       ],
       "schema_module": "host",
       "schema_registration_count": 0,
-      "sha256": "adf6140f06ad4102e107989bfa6e796fe3d005664e983ac7eba25616037b6c6a",
+      "sha256": "df1d65c90713bdb7cd9d7a0a1a721b19d19b8bc2da9cc1daa29b3be8d202cc4a",
       "stem": "host"
     },
     {
@@ -1356,7 +1336,7 @@
       ],
       "schema_module": null,
       "schema_registration_count": 0,
-      "sha256": "f79a28d62d13bebecdf44f89b7a189c322ac74347c48e1b8e72e39b2e5e55069",
+      "sha256": "4fba7257dfadca1275c5bbd143ae8078d2ad96d47dd9a49f74465f1b815f93b5",
       "stem": "matchmaking"
     },
     {
@@ -1368,7 +1348,7 @@
       ],
       "schema_module": "modtools",
       "schema_registration_count": 0,
-      "sha256": "79339591dd402343bc1d6df91c5a9c25daf46657975438556fe0cd3357bfac1f",
+      "sha256": "2b7b868c150978d1100df9f1a1295b5d2ed0e6bba35d1a4faf8331e22489f50f",
       "stem": "modtools"
     },
     {
@@ -1383,7 +1363,7 @@
       ],
       "schema_module": "server",
       "schema_registration_count": 766,
-      "sha256": "8bf90948f94ff516a5ca6566d3365baaca9815a0d64d8a9194bbdfd9d5532cfd",
+      "sha256": "c30c577958c46dacb8558a0187494e40ad1e1131b0b77ea561de143e12a98026",
       "stem": "server"
     },
     {

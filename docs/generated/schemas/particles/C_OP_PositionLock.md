@@ -8,7 +8,7 @@ kind: class
 
 # C_OP_PositionLock
 
-> Source: **Build 27215354** · 2026-12-07 · `windows-x86_64` · schema `0.13.0`
+> Source: **Build 27459479** · 2026-12-17 · `windows-x86_64` · schema `0.13.0`
 
 **Kind:** class · **Size:** 2768 bytes (`0xad0`) · **Align:** 8 · **Module:** particles
 
