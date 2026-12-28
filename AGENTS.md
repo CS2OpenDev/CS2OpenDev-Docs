@@ -434,6 +434,21 @@ CS2 is built on Source 2. Its entity system uses a
 All server-side entities ultimately derive from `CEntityInstance` →
 `CBaseEntity`. Client-side mirrors are `C_BaseEntity`-rooted (prefix `C_`).
 
+The engine sits in layers: the Steam runtime loads `engine2`, which hosts the
+game DLLs (`server` and `client`), and those own entities, networking, game
+events and the demo system. Keep the boundaries straight when designing a
+tool. The engine, the game logic, a server plugin and an external tool each
+own different things, and code that blurs them breaks on the next update.
+
+### Demo files
+
+A CS2 demo is an ordered recording of network messages: a tick-based,
+deterministic sequence of delta-compressed entity updates, string-table
+changes and game events. The terms that matter when reading one are game tick
+versus demo tick, server frame, snapshot, baseline, string table and
+interpolation. `demo.proto` and `netmessages.proto` define the messages; see
+[Key Protobuf message groups](#key-protobuf-message-groups).
+
 ---
 
 ## Key server-side entities
@@ -736,6 +751,34 @@ above.
 | `toolutils2` | 21 | 2 |  | https://cs2opendev.github.io/CS2OpenDev-Docs/schemas/toolutils2/ |
 | `vphysics2` | 14 | 1 | Havok physics integration | https://cs2opendev.github.io/CS2OpenDev-Docs/schemas/vphysics2/ |
 | `worldrenderer` | 29 | 3 | World renderer types | https://cs2opendev.github.io/CS2OpenDev-Docs/schemas/worldrenderer/ |
+
+---
+
+## Long-lived external references
+
+Check these before guessing at an engine or plugin interface.
+
+| Resource | Use it for |
+|---|---|
+| [Valve Developer Community](https://developer.valvesoftware.com/) | Source and Source 2 engine architecture, game events, console commands, file formats, the networking overview |
+| [HL2SDK](https://github.com/alliedmodders/hl2sdk) (AlliedModders, branch `cs2`) | Interface contracts, factory exports, `IAppSystem`, the plugin loading model, the engine and game boundary. `public/` holds the interfaces, `game/server/` and `game/client/` the game side, `tier0/` and `tier1/` the core utilities |
+| [Metamod:Source](https://github.com/alliedmodders/metamod-source) | How a server plugin loads without replacing engine binaries: DLL loading, interface negotiation, factory chaining, hook registration |
+| [SourceMod](https://github.com/alliedmodders/sourcemod) | The scripting layer on top of Metamod: event hooks, game event exposure, plugin architecture |
+| [HLAE / AdvancedFX](https://github.com/advancedfx/advancedfx) | Demo playback control, camera manipulation and rendering overrides; the reference for playback timing in spectator and recording tools |
+| [demoinfogo](https://github.com/ValveSoftware/csgo-demoinfo) | Valve's CS:GO demo parser. The CS2 format differs, but it shows demo structure, message decoding and tick reconstruction |
+| [Steamworks](https://partner.steamgames.com/doc/home) | Platform integration and game server APIs |
+
+### Design patterns that hold up
+
+- **Demo analysis:** keep parsing and analysis separate. Reconstruct state
+  deterministically from the message stream, and express stats as rules or
+  projections over that state rather than one large conditional pipeline.
+- **Server plugins:** acquire interfaces through the engine's factories and
+  use supported hooks. Binary patches and direct memory writes break on every
+  game update.
+- **Broadcast and spectator tools:** keep playback control, camera control and
+  rendering separate, and drive the game from outside (console commands, demo
+  playback controls) wherever the task allows instead of injecting into it.
 
 ---
 
